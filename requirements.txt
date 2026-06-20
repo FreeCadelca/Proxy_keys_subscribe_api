@@ -1,0 +1,4 @@
+SQLAlchemy~=2.0.0
+fastapi~=0.137.2
+aiosqlite~=0.21.0
+uvicorn[standard]
